@@ -1,6 +1,6 @@
 # Sohayb El Yaktini
 
-### CS Engineering student
+### Computer Science Engineering Student
 
 Interested in computer science, mathematics, machine learning, and scientific computing.
 
@@ -22,6 +22,10 @@ modelling, and software engineering.
 
 `Python` · `Machine Learning` · `Data Analysis` · `Scientific Computing` ·
 `Algorithms` · `Mathematics` · `Software Engineering`
+
+## Currently reading
+
+- *Probabilistic Machine Learning: An Introduction* — Kevin P. Murph
 
 ## Contact
 - Email: elyaktinisohayb.dev@gmail.com

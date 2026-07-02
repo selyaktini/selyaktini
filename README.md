@@ -1,16 +1,27 @@
-## Hi there 👋
+# Sohayb El Yaktini
 
-<!--
-**selyaktini/selyaktini** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Engineering student at ENSEIRB-MATMECA
 
-Here are some ideas to get you started:
+Interested in computer science, mathematics, machine learning, and scientific computing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building rigorous projects at the intersection of data, algorithms,
+modelling, and software engineering.
+
+## Selected projects
+
+- [CycloPredict](https://github.com/selyaktini/cyclopredict)  
+  A data-driven modelling project.
+
+- [RhymeMap](https://github.com/selyaktini/RhymeMap)  
+  A tool for phonetic rhyme analysis and visualization.
+
+- [Algorithmique numérique](https://github.com/selyaktini/algorithmique_numerique)  
+  Numerical methods, scientific computing, and mathematical problem-solving.
+
+## Areas of interest
+
+`Python` · `Machine Learning` · `Data Analysis` · `Scientific Computing` ·
+`Algorithms` · `Mathematics` · `Software Engineering`
+
+## Contact
+- Email: elyaktinisohayb.dev@gmail.com

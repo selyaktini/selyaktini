@@ -1,6 +1,6 @@
 # Sohayb El Yaktini
 
-### Engineering student at ENSEIRB-MATMECA
+### CS Engineering student
 
 Interested in computer science, mathematics, machine learning, and scientific computing.
 

@@ -28,4 +28,4 @@ modelling, and software engineering.
 - *Probabilistic Machine Learning: An Introduction* — Kevin P. Murph
 
 ## Contact
-- Email: elyaktinisohayb.dev@gmail.com
+- Email: sohayb.el_yaktini@bordeaux-inp.fr

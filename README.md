@@ -67,19 +67,38 @@ Public portal of the study: [Bordeaux Mobilité](https://bordeaux-mobilite-dashb
 ## Stack
 
 **Programming languages**  
-<img alt="Python, TypeScript, JavaScript, C, Java, LaTeX" src="https://skillicons.dev/icons?i=py,ts,js,c,java,latex&perline=11">
+<img alt="Python, TypeScript, JavaScript, C, C++, Java, Kotlin, R, PHP, Bash, LaTeX, HTML, CSS" src="https://skillicons.dev/icons?i=py,ts,js,c,cpp,java,kotlin,r,php,bash,latex,html,css&perline=15">
 
 **Machine learning and scientific computing**  
-<img alt="scikit-learn" src="https://skillicons.dev/icons?i=sklearn&perline=11"> <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-0F4C81?style=flat-square"> <img alt="NLTK" src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square">
+<img alt="PyTorch, scikit-learn" src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=15">
+<br>
+<img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"> <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"> <img alt="SciPy" src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=black"> <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"> <img alt="GeoPandas" src="https://img.shields.io/badge/GeoPandas-139A5B?style=flat-square&logo=geopandas&logoColor=white"> <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square"> <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-0F4C81?style=flat-square"> <img alt="NetworkX" src="https://img.shields.io/badge/NetworkX-2C7FB8?style=flat-square"> <img alt="NLTK" src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square"> <img alt="GSL" src="https://img.shields.io/badge/GSL-555555?style=flat-square"> <img alt="Graph neural networks" src="https://img.shields.io/badge/Graph_neural_networks-0969da?style=flat-square"> <img alt="Random Forest" src="https://img.shields.io/badge/Random_Forest-0969da?style=flat-square">
 
-**Software engineering**  
-<img alt="Astro, Node.js, FastAPI, Next.js, Vitest" src="https://skillicons.dev/icons?i=astro,nodejs,fastapi,nextjs,vitest&perline=11"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square"> <img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white"> <img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white"> <img alt="ESLint" src="https://img.shields.io/badge/ESLint-4B32C3?style=flat-square&logo=eslint&logoColor=white"> <img alt="KaTeX" src="https://img.shields.io/badge/KaTeX-282C34?style=flat-square">
+**LLM tooling**  
+<img alt="Ollama" src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"> <img alt="RAG and embeddings" src="https://img.shields.io/badge/RAG_&_embeddings-0969da?style=flat-square">
 
-**Currently learning** (coursework)  
-<img alt="Spring, Kubernetes, Kafka" src="https://skillicons.dev/icons?i=spring,kubernetes,kafka&perline=11"> — concurrent and distributed programming, software testing, formal verification.
+**Web and application development**  
+<img alt="React, Next.js, Astro, FastAPI, Spring Boot, Tailwind CSS, Vite, Node.js, Android Studio" src="https://skillicons.dev/icons?i=react,nextjs,astro,fastapi,spring,tailwind,vite,nodejs,androidstudio&perline=15">
+<br>
+<img alt="Jetpack Compose" src="https://img.shields.io/badge/Jetpack_Compose-7F52FF?style=flat-square&logo=jetpackcompose&logoColor=white"> <img alt="Retrofit" src="https://img.shields.io/badge/Retrofit-2E7D32?style=flat-square"> <img alt="Gradle" src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white"> <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white"> <img alt="Canvas 2D" src="https://img.shields.io/badge/Canvas_2D-E34F26?style=flat-square"> <img alt="WebGL" src="https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white"> <img alt="MapLibre GL" src="https://img.shields.io/badge/MapLibre_GL-3D4DB7?style=flat-square&logo=maplibre&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white">
 
-**Infrastructure and developer tools**  
-<img alt="Git, GitHub, GitHub Actions, Docker, Linux, Bash" src="https://skillicons.dev/icons?i=git,github,githubactions,docker,linux,bash&perline=11"> <img alt="Make" src="https://img.shields.io/badge/GNU_Make-427819?style=flat-square">
+**Databases and data engineering**  
+<img alt="PostgreSQL, MongoDB, Redis, SQLite, Kafka" src="https://skillicons.dev/icons?i=postgres,mongodb,redis,sqlite,kafka&perline=15">
+<br>
+<img alt="SQL" src="https://img.shields.io/badge/SQL-336791?style=flat-square"> <img alt="BigQuery" src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white">
+
+**DevOps and environments**  
+<img alt="Docker, Kubernetes, Git, GitHub, GitHub Actions, Cloudflare, Linux, Arch, Ubuntu, Debian, Windows" src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,cloudflare,linux,arch,ubuntu,debian,windows&perline=15">
+
+**Editors and development tools**  
+<img alt="VS Code, Vim, Neovim, Emacs, Eclipse, npm, CMake" src="https://skillicons.dev/icons?i=vscode,vim,neovim,emacs,eclipse,npm,cmake&perline=15">
+<br>
+<img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-087CFA?style=flat-square"> <img alt="Hyprland" src="https://img.shields.io/badge/Hyprland-1A1E2E?style=flat-square&logo=hyprland&logoColor=white"> <img alt="tmux" src="https://img.shields.io/badge/tmux-4BB829?style=flat-square&logo=tmux&logoColor=white"> <img alt="GNU Make" src="https://img.shields.io/badge/GNU_Make-427819?style=flat-square"> <img alt="GCC" src="https://img.shields.io/badge/GCC-24292f?style=flat-square"> <img alt="GDB" src="https://img.shields.io/badge/GDB-24292f?style=flat-square">
+
+**Testing and formal methods**  
+<img alt="JUnit" src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white"> <img alt="pytest" src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white"> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square"> <img alt="JaCoCo" src="https://img.shields.io/badge/JaCoCo-2E7D32?style=flat-square"> <img alt="TLA+" src="https://img.shields.io/badge/TLA%2B-0969da?style=flat-square"> <img alt="PlusCal" src="https://img.shields.io/badge/PlusCal-0969da?style=flat-square"> <img alt="TLC" src="https://img.shields.io/badge/TLC-0969da?style=flat-square"> <img alt="Dafny" src="https://img.shields.io/badge/Dafny-0969da?style=flat-square">
+
+<sub>Not all at the same level: most of the above I have used in projects, the internship or daily tooling; Spring Boot, Kafka, Kubernetes, BigQuery and the formal-methods tools come from ongoing coursework.</sub>
 
 ## GitHub in numbers
 
@@ -88,7 +107,7 @@ Public portal of the study: [Bordeaux Mobilité](https://bordeaux-mobilite-dashb
   <img alt="Languages across my public repositories, and my recent activity" src="assets/stats-light.svg" width="100%">
 </picture>
 
-<sub>Drawn from the GitHub REST API by <a href="scripts/stats.mjs">scripts/stats.mjs</a> and refreshed weekly by <a href=".github/workflows/stats.yml">a GitHub Action</a>. Languages and last push cover my non-fork public repositories, excluding this profile repository; commit counts come from GitHub's author search over public repositories.</sub>
+<sub>Drawn from the GitHub REST API by <a href="scripts/stats.mjs">scripts/stats.mjs</a> and refreshed weekly by <a href=".github/workflows/stats.yml">a GitHub Action</a>. Programming languages and last push cover my non-fork public repositories, excluding this profile repository; HTML and CSS are excluded from the language mix, because the generated explorer pages of the Bordeaux-Mobilite portal account for ~9.7 MB of HTML. Commit counts come from GitHub's author search over public repositories.</sub>
 
 ## Currently reading
 

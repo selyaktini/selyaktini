@@ -6,6 +6,11 @@ const OWNER = "selyaktini";
 const API_ROOT = "https://api.github.com";
 const PROFILE_REPO = OWNER; // this repository is excluded from language/activity figures
 
+// HTML and CSS are left out of the language mix: the generated explorer pages of
+// the Bordeaux-Mobilite portal (selyaktini.github.io) hold ~9.7 MB of HTML and
+// would otherwise dominate the byte totals. All other values are raw GitHub data.
+const EXCLUDED_LANGUAGES = new Set(["HTML", "CSS"]);
+
 const api = async (path) => {
   const headers = {
     Accept: "application/vnd.github+json",
@@ -33,6 +38,7 @@ const languageProfile = async (repos) => {
   for (const repo of projects) {
     const languages = await api(`/repos/${OWNER}/${repo.name}/languages`);
     for (const [language, bytes] of Object.entries(languages)) {
+      if (EXCLUDED_LANGUAGES.has(language)) continue;
       totals.set(language, (totals.get(language) ?? 0) + bytes);
     }
   }
@@ -138,7 +144,7 @@ const card = (figures, theme) => {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="GitHub statistics of ${OWNER}">
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="8" fill="${palette.background}" stroke="${palette.border}"/>
-  <text x="32" y="38" fill="${palette.text}" font-family="${SANS}" font-size="15" font-weight="600">Languages across my public repositories</text>
+  <text x="32" y="38" fill="${palette.text}" font-family="${SANS}" font-size="15" font-weight="600">Programming languages across public repositories</text>
   <text x="${width - 32}" y="38" text-anchor="end" fill="${palette.secondary}" font-family="${MONO}" font-size="12">${figures.generatedOn}</text>
   <rect x="${bar.x}" y="${bar.y}" width="${bar.w}" height="${bar.h}" rx="2" fill="${theme === "dark" ? "#21262d" : "#eaeef2"}"/>${segments}
   ${legend}
